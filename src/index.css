@@ -1,0 +1,58 @@
+:root {
+  font-family: Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  color: #2e2922;
+  background: #fffdf8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --paper: #fffdf8;
+  --cream: #f5f0e7;
+  --ink: #2e2922;
+  --ink-soft: #534b40;
+  --muted: #827a6e;
+  --line: #e8e1d5;
+  --terracotta: #a35338;
+  --font-latin: 'Arial', sans-serif;
+  --font-serif: 'Batang', 'Noto Serif KR', serif;
+
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--terracotta);
+  outline-offset: 4px;
+}
+
+img {
+  max-width: 100%;
+}
